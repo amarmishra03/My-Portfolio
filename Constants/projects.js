@@ -8,7 +8,7 @@ export const projects = [
     description:
       "A web application to perform real time analytics of a user’s trade history, filter data with a payment gateway to subscribe. Built using React.js, Redux, MUI, Django and Razorpay.", //project description
     githubLink: "", //github repo link
-    projectLink: "https://astragenai.com/", //deployed project link
+    projectLink: "https://astra.softwired.in", //deployed project link
     tech: ["React.js", "Django REST Framework", "MUI"], //techstack of the project, it is advisavble to mention only upto 3 technologies here to maintain the ui
     photo: [
       "/projects/Project1_1.png",
